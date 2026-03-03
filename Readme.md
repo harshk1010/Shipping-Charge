@@ -1,7 +1,7 @@
-#  Shipping Charge Estimator – Spring Boot Project
+#  Shipping Charge Estimator
 
 A backend application that calculates shipping charges in a B2B e-commerce marketplace.  
-Built using **Spring Boot 3**, following clean layered architecture with **Strategy Pattern**, **Caching**, **Swagger**, and **JUnit + Mockito testing**.
+Built using **Spring Boot**, following clean layered architecture with **Strategy Pattern**, **Caching**, **Swagger**, and **JUnit + Mockito testing**.
 
 ---
 
