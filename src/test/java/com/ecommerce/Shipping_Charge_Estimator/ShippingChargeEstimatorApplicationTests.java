@@ -1,0 +1,13 @@
+package com.ecommerce.Shipping_Charge_Estimator;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ShippingChargeEstimatorApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
